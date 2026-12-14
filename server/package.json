@@ -1,0 +1,18 @@
+{
+  "name": "malabi-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ملعبي - سيرفر حجز الملاعب (Node + Express + SQLite)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node src/seed.js",
+    "reset": "node src/seed.js --reset"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
